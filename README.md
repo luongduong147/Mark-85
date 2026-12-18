@@ -2,7 +2,7 @@
 
 > *"Nhẫn giả không ship thứ mình chưa kiểm. Đó là nhẫn đạo của làng này."*
 
-Chào mừng tới Làng Lá phiên bản code. Đây là cuộn trục nhẫn thuật cho agent của tôi, chạy được trên cả **Claude Code** và **dsh**. Không phải một câu thần chú dài dán vào chat, mà là 17 nhẫn thuật rời. Mỗi thuật làm một việc cho ra hồn, và biết lúc nào nên gọi đồng đội. Cái tên Mark 85 là di sản từ thời trước, giữ lại cho kỷ niệm.
+Chào mừng tới Làng Lá phiên bản code. Đây là cuộn trục nhẫn thuật cho agent của tôi, chạy được trên cả **Claude Code** và **dsh**. Không phải một câu thần chú dài dán vào chat, mà là 18 nhẫn thuật rời. Mỗi thuật làm một việc cho ra hồn, và biết lúc nào nên gọi đồng đội. Cái tên Mark 85 là di sản từ thời trước, giữ lại cho kỷ niệm.
 
 Tôi đã thua đủ trận để rút ra bốn điều:
 
@@ -52,6 +52,7 @@ Nhanh cỡ nào cũng không mua được ngoại lệ.
 | **`refactor-or-nothing`**: *Byakugan* | tự kích hoạt: "có nên refactor không" | Nhìn xuyên kinh mạch codebase, đo nợ kỹ thuật có bằng chứng, ra phán quyết LEAVE / CONTAIN / REFACTOR / REWRITE. Không có "tùy anh". |
 | **`principal-hero`**: *bàn shogi của Shikamaru* | `/principal-hero <chủ đề \| repo>` | Tư duy từ gốc: phân rã thành phần, tính idiot index, xóa trước rồi mới tối ưu. Phiền phức thật, nhưng phải nghĩ cho tới. |
 | **`show-me-the-simply-dump`**: *talk-no-jutsu* | `/show-me-the-simply-dump` | Giải thích như Naruto nói chuyện: không thuật ngữ, ví dụ đời thường, dưới 150 chữ, nghe xong là hiểu. |
+| **`data-justsu`**: *cảm tri thuật của Karin* | `/data-justsu <brief>` | Cảm được chakra lệch trong từng con số. Đọc brief rồi chọn 1 trong 26 playbook phân tích: kiểm dữ liệu trước khi tin, bắt SQL chạy được mà ra số sai, giải thích vì sao metric tăng giảm, A/B test, cohort, funnel, báo cáo tuần, tóm tắt cho sếp. Số đưa ra ngoài phải qua reviewer độc lập trước. |
 
 ### Nhẫn thuật tấn công: làm ra thứ mới
 
@@ -80,6 +81,7 @@ chase-it ──(bắt được gốc)──► generalize-fixed-it ──(sửa 
 principal-hero --arena ──► arena ──► SYNTHESIS.md
 factory ──(builder gặp bài khó)──► claude.ai bridge
 brief ──► the-art-of-vision ──(metric → bộ đo → biểu đồ → 3 hướng → đánh bóng)──► anti-slop --only fe
+câu hỏi về số ──► data-justsu ──(định tuyến → playbook → script)──► analysis-reviewer ──► the-art-of-vision (nếu cần biểu đồ, slide)
 việc to ──► kage-bunshin ──(N phân thân haiku, mỗi con một worktree)──► collect ──► kiểm chứng ──► down
 PR/MR mới ──► dont-ship-shit ──(soi diff)──► anti-slop
                     └──(vá đúng case?)──► generalize-fixed-it
@@ -205,6 +207,7 @@ Thuật mới cũng phải qua cổng làng: chạy `/anti-slop` trên chính n�
   - phần chữ của `anti-slop` rút từ skill `unslop`;
   - tiêu chí test hành vi của `dont-ship-shit` rút từ `principle-test-behavior-not-implementation`.
 - Khung studio, cổng 3 hướng và vòng đánh bóng của `the-art-of-vision` chắt lọc từ [huashu-design](https://github.com/alchaincyf/huashu-design) của 花叔 (MIT). Phần chọn biểu đồ dựa trên nguyên tắc của skill `dataviz` đi kèm Claude Code.
+- 26 playbook, 8 workflow và agent `analysis-reviewer` trong `data-justsu` lấy từ [data-analytics-skills](https://github.com/nimrodfisher/data-analytics-skills) của Nimrod Fisher (MIT). Commit đã nhập ghi trong `data-justsu/UPSTREAM.md`.
 - Tên gọi và không khí lấy cảm hứng từ *Naruto* của Kishimoto Masashi. Đây là dự án fan, không liên quan tới chủ sở hữu bản quyền.
 - Làng do **Luong Duong** (luongduong147@gmail.com) dựng.
 
